@@ -28,6 +28,18 @@ Right Click marks it as failed to install represented with red.
 
 <img width="497" height="591" alt="image" src="https://github.com/user-attachments/assets/6db21c01-1290-44ec-8efc-1fc82972bfd2" />
 
+## Mouse Extra Button 1
+Clicking the extra mouse button will mark it as installed with some issues/bugs represented with yellow.
+
+<img width="521" height="621" alt="image" src="https://github.com/user-attachments/assets/cb90027a-c1e6-404a-aff0-6fbd261ecc24" />
+
+## Middle Mouse Button
+Clicking the middle mouse button will mark it as skipped represented with black.
+
+<img width="502" height="617" alt="image" src="https://github.com/user-attachments/assets/c74ff9b1-2ac7-4344-8a24-3da06e2b795d" />
+
+
+
 # Known Issues
 - *None*
 # Extra Info
